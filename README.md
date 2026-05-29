@@ -42,7 +42,6 @@ Obtenir une clé gratuite sur [openweathermap.org](https://openweathermap.org/ap
 ## Lancer le projet
 
 ```bash
-flutter pub get
 flutter run
 ```
 
